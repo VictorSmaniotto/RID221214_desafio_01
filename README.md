@@ -1,5 +1,9 @@
 # Desafio 01 - Landing Page de Arquitetura
 
+## 🔗 Links
+
+- **Planilha**: https://docs.google.com/spreadsheets/d/1jH621k2Fx6O3168-QmxCLn_Ugruxsz-HGaaUYSjyMsY/edit?usp=sharing
+- **URL**: https://earnest-scone-3195e2.netlify.app/
 
 ## 🚀 Tecnologias Utilizadas
 
